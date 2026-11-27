@@ -1,0 +1,98 @@
+[
+ {
+  "cand": "B",
+  "held": "H3",
+  "order": [
+   "held",
+   "cand"
+  ]
+ },
+ {
+  "cand": "D",
+  "held": "H3",
+  "order": [
+   "cand",
+   "held"
+  ]
+ },
+ {
+  "cand": "C",
+  "held": "H3",
+  "order": [
+   "held",
+   "cand"
+  ]
+ },
+ {
+  "cand": "C",
+  "held": "H1",
+  "order": [
+   "cand",
+   "held"
+  ]
+ },
+ {
+  "cand": "B",
+  "held": "H1",
+  "order": [
+   "cand",
+   "held"
+  ]
+ },
+ {
+  "cand": "C",
+  "held": "H2",
+  "order": [
+   "held",
+   "cand"
+  ]
+ },
+ {
+  "cand": "A",
+  "held": "H2",
+  "order": [
+   "held",
+   "cand"
+  ]
+ },
+ {
+  "cand": "A",
+  "held": "H3",
+  "order": [
+   "cand",
+   "held"
+  ]
+ },
+ {
+  "cand": "D",
+  "held": "H2",
+  "order": [
+   "held",
+   "cand"
+  ]
+ },
+ {
+  "cand": "B",
+  "held": "H2",
+  "order": [
+   "held",
+   "cand"
+  ]
+ },
+ {
+  "cand": "D",
+  "held": "H1",
+  "order": [
+   "cand",
+   "held"
+  ]
+ },
+ {
+  "cand": "A",
+  "held": "H1",
+  "order": [
+   "cand",
+   "held"
+  ]
+ }
+]
